@@ -1,16 +1,15 @@
-# Syscalls
 Syscalls are called by raising a software interrupt with the syscalls id.
 All syscalls with the id and a short description can be found in [api.dasm](https://github.com/S0lll0s/S0lllOS/blob/master/api.dasm)
 Syscalls may change registers A, B and C and return a value in A.
 
-## OS (os.dasm)
+### OS (os.dasm)
 **OS_VERSION (0xf000)**
 returns the OS' Version in A. MMMMMMMMmmmmmmmm M=Major m=minor
 	
 **OS_SHUTDOWN (0xf001)**
 shuts the system down (kills all processes and halts)
 ***
-## PROC (proc.dasm)
+### PROC (proc.dasm)
 **PROC_EXIT (0xf010)**
 terminates the current (calling) process
 
@@ -30,7 +29,7 @@ creates a new process from the memory at A, returns the new pid
 skips current process / slice (give other processes more time)
 is directly mapped to _threading_next_slice, see handler.dasm
 ***
-## IO (io.dasm)
+### IO (io.dasm)
 **PUTS (0xf020)**
 writes string at A to the console (if connected)
 	
@@ -64,7 +63,7 @@ writes C words from B into file A
 **FREAD (0xf02a)**
 reads C words from file A into memory at B, starting from current cursor
 ***
-## UTILS (utils.dasm)
+### UTILS (utils.dasm)
 **MEMSET (0xf030 )**
 sets memory between (including) A and B to C
 
@@ -74,7 +73,7 @@ copies memory between (including) A and B too memory starting at C
 **STRCMP (0xf032)**
 compares two strings, returns 1 on success, B is the last character tested
 ***
-## HARDWARE (hw.dasm)
+### HARDWARE (hw.dasm)
 **CLAIM_HARDWARE (0xf040)**
 turns off interrupts with message A in all other processes
 
@@ -87,14 +86,14 @@ registers the interrupt handler for message A at B
 **REMOVE_INTERRUPT  (0xf043)**
 removes the interrupt handler for message A
 ***
-## MESSAGE (msg.dasm)
+### MESSAGE (msg.dasm)
 **MSG_POLL (0xf050)**
 polls a message from the queue into memory at A, returns 1 on success, 0 if no new message
 
 **MSG_SEND (0xf051)**
 sends message B to process with id A
 ***
-## MEMORY MANAGEMENT (mem.dasm)
+### MEMORY MANAGEMENT (mem.dasm)
 **MEM_ALLOC (0xf060)**
 allocates A words of memory for the current process, returns 0 or the address
 
