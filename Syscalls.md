@@ -1,12 +1,14 @@
-Syscalls are called by raising a software interrupt with the syscalls id.
-All syscalls with the id and a short description can be found in [api.dasm](https://github.com/S0lll0s/S0lllOS/blob/master/api.dasm)
-Like function calls, syscalls may modify registers A, B and C and return a value in A.
+Syscalls a way for user programs to communicate with the OS. 
+By using syscalls, the user program can use IO functions, interface with hardware and do some other (cool) things.
 
 ## Usage
+Syscalls are called by raising a software interrupt with the syscalls id.
+
 You can include api.dasm in your project to comfortably call the syscalls by their names or type out the codes directly:
     INT [os_version]
     INT 0xf000
-will both set A to the S0lllOS version.
+will both set A to the S0lllOS version.  
+Like function calls, syscalls may modify registers A, B and C and return a value in A.
 
 ## List
 ### OS (os.dasm)
