@@ -1,0 +1,1 @@
+Welcome to the S0lllOS wiki!
