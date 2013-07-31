@@ -4,7 +4,7 @@ All syscalls with the id and a short description can be found in [api.dasm](http
 Syscalls may change registers A, B and C and return a value in A.
 
 ## OS (os.dasm)
-# OS_VERSION (0xf000)
+### OS_VERSION (0xf000)
 returns the OS' Version in A. MMMMMMMMmmmmmmmm M=Major m=minor
 	
 ### OS_SHUTDOWN (0xf001)
