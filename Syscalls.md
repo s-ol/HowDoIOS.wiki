@@ -1,7 +1,14 @@
 Syscalls are called by raising a software interrupt with the syscalls id.
 All syscalls with the id and a short description can be found in [api.dasm](https://github.com/S0lll0s/S0lllOS/blob/master/api.dasm)
-Syscalls may change registers A, B and C and return a value in A.
+Like function calls, syscalls may modify registers A, B and C and return a value in A.
 
+## Usage
+You can include api.dasm in your project to comfortably call the syscalls by their names or type out the codes directly:
+    INT [os_version]
+    INT 0xf000
+will both set A to the S0lllOS version.
+
+## List
 ### OS (os.dasm)
 **OS_VERSION (0xf000)**
 returns the OS' Version in A. MMMMMMMMmmmmmmmm M=Major m=minor
