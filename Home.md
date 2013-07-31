@@ -1,6 +1,6 @@
 Welcome to the S0lllOS wiki!
 
-Documented pages:
+Currently documented pages:
 * [[Syscalls]]
 * [[Multitasking]]
 * [[Calling Convention]]
