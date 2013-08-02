@@ -4,3 +4,4 @@ Currently documented pages:
 * [[Syscalls]]
 * [[Multitasking]]
 * [[Calling Convention]]
+* [[Dynamic Memory Allocation]]
