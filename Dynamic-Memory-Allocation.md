@@ -7,6 +7,7 @@ The buddy sizes available are all powers of two between 4 and the arena size (0x
 ## Buddy Info / Descriptor Structures
 The information about the buddies is stored in the buddy info / buddy descriptor structures.
 All buddies of the same size make up a linked list:
+
 | field | size | notes |
 | ----- |:----:| ----- |
 | pid   |  1w  | 0 if unallocated |
