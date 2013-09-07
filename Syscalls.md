@@ -108,8 +108,9 @@ allocates A words of memory for the current process, returns 0 or the address
 
 **![done](http://i.imgur.com/crFjkxm.png)MEM_FREE (0xf061)**
 frees the memory at A
-
-
+***
+   
+   
 ![done](http://i.imgur.com/sP5cqwu.png) finished
 ![done](http://i.imgur.com/crFjkxm.png) not tested
 ![done](http://i.imgur.com/Otx8K0g.png) not implemented / broken
