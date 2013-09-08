@@ -15,7 +15,7 @@ Like function calls, syscalls may modify registers A, B and C and return a value
 **![done][done] OS_VERSION (0xf000)**
 returns the OS' Version in A. MMMMMMMMmmmmmmmm M=Major m=minor
 	
-**![broken][broken]OS_SHUTDOWN (0xf001)**
+**![untested][untested]OS_SHUTDOWN (0xf001)**
 shuts the system down (kills all processes and halts)
 ***
 ### PROC (proc.dasm)
