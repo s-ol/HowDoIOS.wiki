@@ -22,7 +22,7 @@ shuts the system down (kills all processes and halts)
 **![broken][broken]PROC_EXIT (0xf010)**
 terminates the current (calling) process
 
-**![done][done]PROC_GETID (0xf012)**
+**![done][done]PROC_GETID (0xf011)**
 returns pid of the calling process
 
 **![broken][broken]PROC_FORK (0xf012)**
