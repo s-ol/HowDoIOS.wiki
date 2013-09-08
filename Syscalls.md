@@ -19,7 +19,7 @@ returns the OS' Version in A. MMMMMMMMmmmmmmmm M=Major m=minor
 shuts the system down (kills all processes and halts)
 ***
 ### PROC (proc.dasm)
-**![broken][broken]PROC_EXIT (0xf010)**
+**![untested][untested]PROC_EXIT (0xf010)**
 terminates the current (calling) process
 
 **![done][done]PROC_GETID (0xf011)**
@@ -28,7 +28,7 @@ returns pid of the calling process
 **![broken][broken]PROC_FORK (0xf012)**
 copies the calling process. returns the child pid in the main, 0 in the child process
 
-**![broken][broken]PROC_KILL (0xf013)**
+**![untested][untested]PROC_KILL (0xf013)**
 terminates process with pid
 
 **![broken][broken]PROC_EXEC (0xf014)**
