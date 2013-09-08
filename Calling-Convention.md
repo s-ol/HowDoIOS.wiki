@@ -1,4 +1,4 @@
-Every function should match the RFC X1000 (Registercall) convention, as seen on [0x10cwiki][1]:
+Every function should match the RFC X1000 (Registercall) convention, ~~as seen on [0x10cwiki][1]:~~ (offline)
 * the called function may change contents of the A, B and C registers and return a single-word value in A
 * additional parameters and the return address are to be pushed on the stack before jumping to the function
 * on return, the calling (**not the calling**) code has to remove additional parameters from the stack
