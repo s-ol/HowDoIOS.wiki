@@ -19,4 +19,4 @@ User applications interact with drivers via the app_call hook. Note that because
 Sometimes it might be useful for applications to bypass the driver and use the hardware in "real mode".
 This cane be done using the CLAIM_HARDWARE syscall.
 It will only work if no other application has claimed the hardware.
-If the message is claimed, all interrupts will be sent to the [interrupt address][[Multitasking]] of the claiming process.
+If the message is claimed, all interrupts will be sent to the [interrupt address](Multitasking) of the claiming process.
