@@ -31,7 +31,7 @@ copies the calling process. returns the child pid in the main, 0 in the child pr
 **![untested][untested]PROC_KILL (0xf013)**
 terminates process with pid
 
-**![broken][broken]PROC_EXEC (0xf014)**
+**![untested][untested]PROC_EXEC (0xf014)**
 creates a new process from the memory at A, returns the new pid
 
 **![untested][untested]PROC_SKIP (0xf015)**
