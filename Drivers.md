@@ -1,5 +1,5 @@
 _This is the first attempt to settle on a driver specification.
-Everything highly subject to change
+Everything is subject to change_
 
 Driver Processes are special processes that create a layer of abstraction between user applications and the hardware.
 The first words of a driver's memory resemble a function table:
