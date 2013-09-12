@@ -2,7 +2,7 @@ _This is the first attempt to settle on a driver specification.
 Everything is subject to change_
 
 Driver Processes are special processes that create a layer of abstraction between user applications and the hardware.
-The first word of a driver should be 0x9782 (ADD PC, 4). This will make a jump past the next four words resembling a function table:
+The first word of a driver should be 0x9782 (`ADD PC, 4`). This will make a jump past the next four words resembling a function table:
 
 | field | size | notes |
 | ----- |:----:| ----- |
