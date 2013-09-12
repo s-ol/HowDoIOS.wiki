@@ -11,7 +11,8 @@ The first words of a driver's memory resemble a function table:
 | interrupt | 1w | called every time a registered interrupt get's sent<br>parameters: `interrupt` |
 | app_call | 1w | called every time an user app wants something<br>parameters: **null**, `action`[, `arg1`[, `arg2`...] |
 
-Actual code may be placed below that.
+Below that there has to be a "main" routine that gets called regularily, just like every other process.
+In order not to waste time not doing anything, drivers should call "PROC_SKIP" when idling.
 
 User applications interact with drivers via the app_call hook. Note that because of the syscall syntax the parameter in `A` is worthless (the driver id). `B` contains the `action`, if existing, parameters are in the C register and on the stack (beneath the return adress, see [[Calling Convention]]).
 
