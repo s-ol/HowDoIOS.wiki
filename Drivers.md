@@ -51,6 +51,6 @@ In order not to completely block multitasking when performing time-expensive ope
 
 ## Bypassing the Driver
 Sometimes it might be useful for applications to bypass the driver and use the hardware in "real mode".
-This cane be done using the CLAIM_HARDWARE syscall.
+This cane be done using the DRIVER_BYPASS syscall.
 It will only work if no other application has claimed the hardware.
 If the message is claimed, all interrupts will be sent to the [interrupt address](Multitasking) of the claiming process.
