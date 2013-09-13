@@ -12,6 +12,8 @@ The first words resemble two function tables. The first one fixed-size (3w), the
 | export_size | 1w | number of following entries |
 | exports | ?w | parameters according to calling convention |
 
+Interrupts can be registered / unregistered with DRIVER_REGISTER/REMOVE_INT.
+
 Below that, there should be a standard routine, that performs regular actions / checks etc.
 To save process time, drivers should always do an INT PROC_SKIP instead of idling.
 
