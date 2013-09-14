@@ -13,7 +13,7 @@ The list is cyclic, meaning the last element should point to the first.
 | PC | 1w | - |
 | SP | 1w | - |
 | EX | 1w | - |
-| general interrupt address | 1w | not to be confused with IA,<br/> this is not saved / restored |
+| locking thread | 1w | semaphore-thread's pid when S-flag is set |
 | flags | 2w | 00000ldo 000000SL<br/>l - library, d - driver; o - system processe<br/>L - locked: don't run this task, S - semaphore'd: don't go here, instead freeze calling process (libs) |
 
 This makes a total size of 16 words, perfectly fitting into a dynamically allocated piece of memory.
