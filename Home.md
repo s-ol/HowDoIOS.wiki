@@ -5,4 +5,6 @@ Currently documented pages:
 * [[Multitasking]]
 * [[Calling Convention]]
 * [[Dynamic Memory Allocation]]
-* [[Driver]] [WIP]
+* [[Driver]]
+* [[Driver Floppy]]
+* [[Bootstrap]]
