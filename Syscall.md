@@ -1,4 +1,4 @@
-Syscalls a way for user programs to communicate with the OS. 
+Syscalls are a way for user programs to communicate with the OS. 
 By using syscalls, the user program can use IO functions, interface with hardware and do some other (cool) things.
 
 ## Usage
