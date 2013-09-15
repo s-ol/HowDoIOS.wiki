@@ -19,7 +19,7 @@ After this basic information it contains all driver infos, storing their name an
 
 ### Driver Sectors
 Every driver has it's own sector. The sector id doubles as the driver_info_list entry offset from the start of the header.
-The driver will  be copied and run directly, and should confirm to the [Driver Standard](Drivers).
+The driver will  be copied and run directly, and should confirm to the [Driver Standard](Driver).
 ***
 
 An example floppy ready to assemble can be found in utils/driver_floppy.dasm.
