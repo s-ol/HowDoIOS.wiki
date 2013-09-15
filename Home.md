@@ -1,7 +1,7 @@
 Welcome to the S0lllOS wiki!
 
 Currently documented pages:
-* [[Syscalls]]
+* [[Syscall]]
 * [[Multitasking]]
 * [[Calling Convention]]
 * [[Dynamic Memory Allocation]]
