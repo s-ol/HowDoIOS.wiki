@@ -5,4 +5,4 @@ Currently documented pages:
 * [[Multitasking]]
 * [[Calling Convention]]
 * [[Dynamic Memory Allocation]]
-* [[Drivers]] [WIP]
+* [[Driver]] [WIP]
