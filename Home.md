@@ -1,4 +1,4 @@
-Welcome to the S0lllOS wiki!
+Welcome to the HowDoIOS wiki!
 
 Currently documented pages:
 * [[Syscall]]

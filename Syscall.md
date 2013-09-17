@@ -7,7 +7,7 @@ Syscalls are called by raising a software interrupt with the syscalls id.
 You can include api.dasm in your project to comfortably call the syscalls by their names or type out the codes directly:
     INT [os_version]
     INT 0xf000
-will both set A to the S0lllOS version.  
+will both set A to the HowDoIOS version.  
 Like function calls, syscalls may modify registers A, B and C and return a value in A.
 
 ## List
