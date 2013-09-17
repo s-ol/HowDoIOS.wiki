@@ -1,22 +1,9 @@
 _This is the first attempt to settle on a driver specification.
 Everything is subject to change_
 
-Driver Processes are special [libraries](Library) that create a layer of abstraction between user applications and the hardware.
-Just like woth libraries, the first words resemble a function table, although drivers have two more fixed hooks, `setup` and `interrupt`:
-
-| field | size | notes |
-| ----- |:----:| ----- |
-| num_exports| 1w | number of exports, including the fixed hooks |
-| init | 1w | called once at first use of driver |
-| exit | 1w | called once when driver is about to get shut down |
-| setup| 1w | called once at first use of driver<br>parameters: `hardware ID` |
-| interrupt | 1w | called every time a registered interrupt get's sent<br>parameters: `interrupt` |
-| other_exports | ?w | parameters according to calling convention |
-
-`interrupt` captures the interrupts registered with [DRIVER_REGISTER_INT](Syscall#driver-driverdasm).
-
-Below that, there should be a standard routine, that performs regular actions / checks etc.
-To save process time, drivers should always do an INT [PROC_SKIP](Syscall#proc-procdasm) instead of idling.
+Driver Processes are a mix of [libraries](Library) and processess, that create a layer of abstraction between user applications and the hardware.
+~~Just like woth libraries, the first words resemble a function table, although drivers have two more fixed hooks, `setup` and `interrupt`:~~
+**I need to redo the header and general binary interface.**
 
 ## Export functions
 The export table can be acquired by user applications with the [LIB_GET_EXPORTS](Syscall#lib-libdasm) syscall.
