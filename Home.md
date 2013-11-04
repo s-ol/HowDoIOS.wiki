@@ -5,6 +5,8 @@ Currently documented pages:
 * [[Multitasking]]
 * [[Calling Convention]]
 * [[Dynamic Memory Allocation]]
+
+(Partially) Deprecated Pages:
 * [[Driver]]
 * [[Binary Interface]]
 * [[Driver Floppy]]
