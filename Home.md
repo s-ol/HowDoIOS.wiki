@@ -6,5 +6,6 @@ Currently documented pages:
 * [[Calling Convention]]
 * [[Dynamic Memory Allocation]]
 * [[Driver]]
+* [[Binary Interface]]
 * [[Driver Floppy]]
 * [[Bootstrap]]
