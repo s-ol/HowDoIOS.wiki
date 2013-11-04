@@ -1,3 +1,5 @@
+_**This entry is deprecated!** whilst most of it will still be right after I am done with [Drivers](Driver), some of it will change. Be advised._
+
 All Applications and drivers that have to be loaded after boot time have to confirm to this standard [or any other binary interface, should they be supported some day].
 
 Header
