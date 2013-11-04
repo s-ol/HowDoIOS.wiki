@@ -19,7 +19,8 @@ Unlike libraries _(?)_ drivers have their own process, meaning that their entry 
 Hardware drivers are also advised to register interrupt handlers via the [Hardware Syscalls](Syscall#hardware-hwdasm) in order to react to their hardware's interrupts.
 
 ### Specifications
-
+uint = unsigned int, int = signed int.
+`(*type)( args )` means the field is a function pointer, `uint` means its a value.
 <table>
 <tr><th width="200px">field</th><th width="200px">type</th><th>description</th></tr>
 <tr><td colspan="3" align="center"><b>BLOCK_IO</b> - Block-based I/O (eg. for M35FD)</td></tr>
@@ -29,78 +30,77 @@ Hardware drivers are also advised to register interrupt handlers via the [Hardwa
   <td>size of a single block, in words</td>
 </tr>
 <tr>
-  <td>(*init)()</td>
-  <td>void()</td>
+  <td>init()</td>
+  <td>(*void)()</td>
   <td>called once when the driver is loaded</td>
 </tr>
 <tr>
-  <td>(*exit)()</td>
-  <td>void()</td>
+  <td>exit()</td>
+  <td>(*void)()</td>
   <td>called once when the system is going down or the driver is unloaded</td>
 </tr>
 <tr>
-  <td>(*load)( id, *dest )</td>
-  <td>void( uint, *uint )</td>
+  <td>load( id, *dest )</td>
+  <td>(*void)( uint, *uint )</td>
   <td>load block `#id` into buffer at `dest`</td>
 </tr>
 <tr>
-  <td>(*store)( id, *dest )</td>
-  <td>void( uint, *uint )</td>
+  <td>store( id, *dest )</td>
+  <td>(*void)( uint, *uint )</td>
   <td>store buffer at `dest` in block `#id`</td>
 </tr>
 <tr><td colspan="3" align="center"><b>FILESYSTEM</b> - Filesystem to store data organized in files</td></tr>
 <tr>
-  <td>(*init)()</td>
-  <td>void()</td>
+  <td>init()</td>
+  <td>(*void)()</td>
   <td>called once when the driver is loaded</td>
 </tr>
 <tr>
-  <td>(*exit)()</td>
-  <td>void()</td>
+  <td>exit()</td>
+  <td>(*void)()</td>
   <td>called once when the system is going down or the driver is unloaded</td>
 </tr>
 <tr>
-  <td>(*fopen)( filename )</td>
-  <td>uint( const char[] )</td>
+  <td>fopen( filename )</td>
+  <td>(*uint)( const char[] )</td>
   <td>opens a file for reading and writing, returns intern file descriptor or 0</td>
 </tr>
 <tr>
-  <td>(*fclose)( fd )</td>
-  <td>void( uint )</td>
+  <td>fclose( fd )</td>
+  <td>(*void)( uint )</td>
   <td>closes a file</td>
 </tr>
 <tr>
-  <td>(*freads)( fd, *buffer )</td>
-  <td>uint( uint, char[] )</td>
+  <td>freads( fd, *buffer )</td>
+  <td>(*uint)( uint, char[] )</td>
   <td>reads from file `fd` until a `\0` character is detected. Returns number of read words. <b>WARNING: Overflows</b></td>
 </tr>
 <tr>
-  <td>(*freadn)( fd, size, *buffer )</td>
-  <td>uint( uint, uint, char[] )</td>
+  <td>freadn( fd, size, *buffer )</td>
+  <td>(*uint)( uint, uint, char[] )</td>
   <td>reads from `size` words from file `fd` into buffer at `buffer`. Returns number of read words (EOF)</td>
 </tr>
 <tr>
-  <td>(*fwrites)( fd, *buffer )</td>
-  <td>uint( uint, char[] )</td>
+  <td>fwrites( fd, *buffer )</td>
+  <td>(*uint)( uint, char[] )</td>
   <td>writes from buffer `buffer` to file `fd` until a `\0` character is detected. Returns number of written words</td>
 </tr>
 <tr>
-  <td>(*fwriten)( fd, size, *buffer )</td>
-  <td>void( uint, uint, char[] )</td>
+  <td>fwriten( fd, size, *buffer )</td>
+  <td>(*void)( uint, uint, char[] )</td>
   <td>writes `size` words from buffer at `buffer` to file `fd`</td>
 </tr>
 <tr>
-  <td>(*fseekf)( fd, amount )</td>
-  <td>uint( uint, uint )</td>
+  <td>fseekf( fd, amount )</td>
+  <td>(*uint)( uint, uint )</td>
   <td>seeks `amount` words forwards in file `fd`. Returns number of seeked words (EOF)</td>
 </tr>
 <tr>
-  <td>(*fseebf)( fd, amount )</td>
-  <td>uint( uint, uint )</td>
+  <td>fseekb( fd, amount )</td>
+  <td>(*uint)( uint, uint )</td>
   <td>seeks `amount` words backwards in file `fd`. Returns number of seeked words (Start O F)</td>
 </tr>
 </table>
-
 ***
 ##**Everything below is deprecated**
 >Driver Processes are a mix of [libraries](Library) and processess, that create a layer of abstraction >between user applications and the hardware.
