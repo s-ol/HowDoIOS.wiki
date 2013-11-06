@@ -38,7 +38,8 @@ All routines in this table must confirm too the [[Calling Convention]]
 | interfaces | 0-Nw | ids of the [interfaces](Drivers#Specifications) implemented, ommited if `num entries` is `0` |
 | interface exports | 0-Nw | exports of each interface, ommited if `num entries` is `0` |
 
-Interface Exports:
+**Interface Exports:**
+
 | field | size | notes |
 | ----- |:----:| ----- |
 | num entries | 1w | number of entries for corresponding interface; `0` if interface is virtual |
