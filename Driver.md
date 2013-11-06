@@ -23,6 +23,7 @@ uint = unsigned int, int = signed int.
 `(*type)( args )` means the field is a function pointer, `uint` means its a value.
 <table>
 <tr><th width="200px">field</th><th width="200px">type</th><th>description</th></tr>
+<tr><td colspan="3" align="center"><b>HARDWARE</b> - Hardware ID (<i>virtual</i>)<br/>this interface is virtual, it can only be used as an import</td></tr>
 <tr><td colspan="3" align="center"><b>BLOCK_IO</b> - Block-based I/O (eg. for M35FD)</td></tr>
 <tr>
   <td>blocksize</td>
