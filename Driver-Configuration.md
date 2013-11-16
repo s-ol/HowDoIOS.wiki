@@ -1,5 +1,28 @@
-Everything below is deprecated, even though parts of it are still valid. This page must rest until [Drivers](Driver) are fully fleshed out.
+The Driver Configuration describes the relations between the [Drivers](Driver) that are loaded on startup.
+It consists of a list of drivers to load preceded by the number of entries:
 
+| field | size | notes |
+| ----- |:----:| ----- |
+| num_drivers | 1w | - |
+| driver_info_list | 0..Nw | see below |
+| num_defaults | 1w | - |
+| defaults | 0..Nw | see below |
+
+## Driver Info
+| field | size | notes |
+| ----- |:----:| ----- |
+| num_entries | 1w | - |
+| ids | 0..Nw | ids of imported drivers, counted from the beginning of the driver list |
+
+## Defaults
+The defaults are used when spawning new processes after bootup. The default defaults to the first known driver implementing the interface if not specified here.
+| field | size | notes |
+| ----- |:----:| ----- |
+| inerface | 1w | the interface id |
+| id| 1w | id of the exportin driver, counted from the beginning of the driver list |
+
+
+## Everything below is deprecated
 >The driver floppy is required to boot. It stores all available drivers that might be dynamically assigned >to the available hardware.
 >
 >## Format
