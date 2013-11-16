@@ -10,4 +10,4 @@ Currently documented pages:
 * [[Driver]]
 * [[Binary Interface]]
 * [[Driver Floppy]]
-* [[Bootstrap]]
+* [[Booting]]
