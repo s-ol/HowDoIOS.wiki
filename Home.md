@@ -9,5 +9,5 @@ Currently documented pages:
 (Partially) Deprecated Pages:
 * [[Driver]]
 * [[Binary Interface]]
-* [[Driver Floppy]]
+* [[Driver Configuration]]
 * [[Booting]]
