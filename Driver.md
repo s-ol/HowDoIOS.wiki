@@ -26,11 +26,6 @@ uint = unsigned int, int = signed int.
 <tr><td colspan="3" align="center"><b>HARDWARE</b> - Hardware ID (<i>virtual</i>)<br/>this interface is virtual, it can only be used as an import</td></tr>
 <tr><td colspan="3" align="center"><b>BLOCK_IO</b> - Block-based I/O (eg. for M35FD)</td></tr>
 <tr>
-  <td>blocksize</td>
-  <td>uint</td>
-  <td>size of a single block, in words</td>
-</tr>
-<tr>
   <td>init()</td>
   <td>(*void)()</td>
   <td>called once when the driver is loaded</td>
@@ -39,6 +34,11 @@ uint = unsigned int, int = signed int.
   <td>exit()</td>
   <td>(*void)()</td>
   <td>called once when the system is going down or the driver is unloaded</td>
+</tr>
+<tr>
+  <td>blocksize</td>
+  <td>uint</td>
+  <td>size of a single block, in words</td>
 </tr>
 <tr>
   <td>load( id, *dest )</td>
