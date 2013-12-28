@@ -16,6 +16,7 @@ It consists of a list of drivers to load preceded by the number of entries:
 
 ## Defaults
 The defaults are used when spawning new processes after bootup. The default defaults to the first known driver implementing the interface if not specified here.
+
 | field | size | notes |
 | ----- |:----:| ----- |
 | inerface | 1w | the interface id |
