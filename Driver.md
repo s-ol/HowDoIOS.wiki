@@ -51,9 +51,9 @@ uint = unsigned int, int = signed int.
   <td>load block `#id` into buffer at `dest`</td>
 </tr>
 <tr>
-  <td>store( id, *dest )</td>
+  <td>store( *src, id )</td>
   <td>(*void)( uint, *uint )</td>
-  <td>store buffer at `dest` in block `#id`</td>
+  <td>store buffer at `src` in block `#id`</td>
 </tr>
 <tr><td colspan="3" align="center"><b>FILESYSTEM</b> - Filesystem to store data organized in files</td></tr>
 <tr>
