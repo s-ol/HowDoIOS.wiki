@@ -27,20 +27,10 @@ Like function calls, syscalls may modify registers A, B and C and return a value
 | ![untested][untested] | 0xf014 | PROC_EXEC | creates a new process from the memory at A, returns the new pid |
 | ![untested][untested] | 0xf015 | PROC_SKIP | skips current process / slice (give other processes more time) |is directly mapped to _threading_next_slice, see handler.dasm |
 ***
-### IO (io.dasm)
+### DEP (dep.dasm)
 |   | id | literal | description |
 |:-:|:-- |:------- |:----------- |
-| ![broken][broken] | 0xf020 | PUTS | writes string at A to the console (if connected) |	
-| ![broken][broken] | 0xf021 | GETS | waits for a string on the console, write to A (if connected) |	
-| ![broken][broken] | 0xf022 | FOPEN | opens file with name string at A, returns file descriptor or 0 in A |	
-| ![broken][broken] | 0xf023 | FCLOSE | closes file descriptor A |	
-| ![broken][broken] | 0xf024 | FPUTS | writes string at B into file A, starting from current cursor |
-| ![broken][broken] | 0xf025 | FGETS | gets zero-teminated string from file A to memory at B |
-| ![broken][broken] | 0xf026 | FGETSN | gets zero-terminated string or C words from file A to memory at B |
-| ![broken][broken] | 0xf027 | FSEEK | seeks forward B words in file A, starting from current cursor |
-| ![broken][broken] | 0xf028 | FPOS | goes to position B words from start of file A |	
-| ![broken][broken] | 0xf029 | FWRITE | writes C words from B into file A |	
-| ![broken][broken] | 0xf02a | FREAD | reads C words from file A into memory at B, starting from current cursor |
+| ![broken][broken] | 0xf020 | DEP_LOAD | load exports of interface number A into import structure at B |
 ***
 ### UTILS (utils.dasm)
 |   | id | literal | description |
