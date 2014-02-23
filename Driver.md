@@ -41,6 +41,11 @@ uint = unsigned int, int = signed int.
   <td>size of a single block, in words</td>
 </tr>
 <tr>
+  <td>blocks</td>
+  <td>uint</td>
+  <td>number of blocks</td>
+</tr>
+<tr>
   <td>load( id, *dest )</td>
   <td>(*void)( uint, *uint )</td>
   <td>load block `#id` into buffer at `dest`</td>
