@@ -43,7 +43,7 @@ uint = unsigned int, int = signed int.
 <tr>
   <td>blocks</td>
   <td>uint</td>
-  <td>number of blocks</td>
+  <td>number of existing blocks</td>
 </tr>
 <tr>
   <td>load( id, *dest )</td>
