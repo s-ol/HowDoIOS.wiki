@@ -14,6 +14,7 @@ The list is cyclic, meaning the last element should point to the first.
 |                        `SP` |  1w  | -                                                 |
 |                        `EX` |  1w  | -                                                 |
 |             `*locking_task` |  1w  | semaphore-task's proc info when L-flag is set     |
-|                     `flags` |  2w  | `0...0o` `0...0SL`<br/><b>o</b> - system process<br/><b>S</b> - semaphore'd: don't go here, instead freeze calling process (libs), <b>L</b> - locked: don't run this task |
+|                    `header` |  1w  | -                                                 |
+|                     `flags` |  1w  | `o0...0SL`<br/><b>o</b> - system process<br/><b>S</b> - semaphore'd: don't go here, instead freeze calling process (libs), <b>L</b> - locked: don't run this task |
 
 This makes a total size of 16 words, perfectly fitting into a dynamically allocated piece of memory.

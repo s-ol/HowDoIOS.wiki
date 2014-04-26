@@ -6,7 +6,7 @@ A Driver Processes is a Process implementing at least one [Driver Specification]
 ## Using Drivers
 To use a driver a process must add it's interface(s) to his [Dependencies](Binary Interface#Dependencies).
 An Interface should provide a "header file" that allows easy access to the exports via syscalls.
-_In the far future there will maybe be an import-relocation table, but that is not planned for now_
+_In the far future there might be an import-relocation table, but that is not planned for now_
 
 ## Driver Anatomy
 A driver follows, like any other process, the general outline described in the [[Binary Interface]].
@@ -17,6 +17,8 @@ Should there be no specification for your interface in the list below, [open an 
 Unlike libraries _(?)_ drivers have their own process, meaning that their entry point (first word below header) is indeed run. In order not to waste kernel time drivers should usually issue a [PROC_SKIP](Syscall#proc-procdasm) interrupt.
 
 Hardware drivers are also advised to register interrupt handlers via the [Hardware Syscalls](Syscall#hardware-hwdasm) in order to react to their hardware's interrupts.
+
+Every interface is supposed to export (*init()) and (*exit())
 
 ### Specifications
 uint = unsigned int, int = signed int.
