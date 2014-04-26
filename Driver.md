@@ -1,4 +1,4 @@
-_This is the ~~first~~ **second** attempt to settle on a driver specification.
+_This is the ~~first~~ **second** attempt to settle on a driver specification._
 **Everything is subject to change**_
 
 A Driver Processes is a Process implementing at least one [Driver Specification](#Specifications).
@@ -6,7 +6,7 @@ A Driver Processes is a Process implementing at least one [Driver Specification]
 ## Using Drivers
 To use a driver a process must add it's interface(s) to his [Dependencies](Binary Interface#Dependencies).
 An Interface should provide a "header file" that allows easy access to the exports via syscalls.
-*In the far future there will maybe be an import-relocation table, but that is not planned for now*
+_In the far future there will maybe be an import-relocation table, but that is not planned for now_
 
 ## Driver Anatomy
 A driver follows, like any other process, the general outline described in the [[Binary Interface]].

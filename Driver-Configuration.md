@@ -1,26 +1,26 @@
 The Driver Configuration describes the relations between the [Drivers](Driver) that are loaded on startup.
-It consists of a list of drivers to load preceded by the number of entries:
+It consists of a list of drivers to load followed by a list of defaults, each preceded by the number of their entries respectively:
 
-| field | size | notes |
-| ----- |:----:| ----- |
-| num_drivers | 1w | - |
-| driver_info_list | 0..Nw | see below |
-| num_defaults | 1w | - |
-| defaults | 0..Nw | see below |
+|         field | size  | notes     |
+| ------------:|:-----:|:--------- |
+|  num_drivers | 1w    | -         |
+| l_driver_ids | 0..Nw | see below |
+| num_defaults | 1w    | -         |
+|   l_defaults | 0..Nw | see below |
 
 ## Driver Info
-| field | size | notes |
-| ----- |:----:| ----- |
-| num_entries | 1w | - |
-| ids | 0..Nw | ids of imported drivers, counted from the beginning of the driver list |
+|       field | size  | notes                                                                  |
+| -----------:|:-----:|:---------------------------------------------------------------------- |
+| num_entries |    1w | -                                                                      |
+|         ids | 0..Nw | ids of imported drivers, counted from the beginning of the driver list |
 
 ## Defaults
 The defaults are used when spawning new processes after bootup. The default defaults to the first known driver implementing the interface if not specified here.
 
-| field | size | notes |
-| ----- |:----:| ----- |
-| inerface | 1w | the interface id |
-| id| 1w | id of the exportin driver, counted from the beginning of the driver list |
+|    field  | size | notes                                                                    |
+| ---------:|:----:|:------------------------------------------------------------------------ |
+| interface |  1w  | the interface id                                                         |
+|        id |  1w  | id of the exportin driver, counted from the beginning of the driver list |
 
 
 ## Everything below is deprecated
