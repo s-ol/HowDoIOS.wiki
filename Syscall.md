@@ -65,5 +65,5 @@ Like function calls, syscalls may modify registers A, B and C and return a value
 ![broken][broken] not implemented / broken 
 
 [done]: green.png "done icon"
-[untested]: orange.png "untested icon"
+[untested]: yellow.png "untested icon"
 [broken]: red.png "broken icon"
