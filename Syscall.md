@@ -58,13 +58,12 @@ Like function calls, syscalls may modify registers A, B and C and return a value
 |:-:|:-- |:------- |:----------- |
 | ![done][done] | 0xf060 | MEM_ALLOC | allocates A words of memory for the current process, returns 0 or the address |
 | ![untested][untested] | 0xf061 | MEM_FREE | frees the memory at A |
-*** 
+***
    
 ![done][done] finished 
 ![untested][untested] not tested 
 ![broken][broken] not implemented / broken 
 
-
-[done]: http://i.imgur.com/sP5cqwu.png "done icon"
-[untested]: http://i.imgur.com/crFjkxm.png "untested icon"
-[broken]: http://i.imgur.com/Otx8K0g.png "broken icon"
+[done]: green.png "done icon"
+[untested]: orange.png "untested icon"
+[broken]: red.png "broken icon"
