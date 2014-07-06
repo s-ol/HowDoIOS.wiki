@@ -1,4 +1,5 @@
-Welcome to the HowDoIOS wiki!
+![HowDoIOS](howdoios-200x200.png)
+#Welcome to the HowDoIOS wiki!
 
 Currently documented pages:
 * [[Syscall]]
