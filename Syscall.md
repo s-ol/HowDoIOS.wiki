@@ -16,7 +16,7 @@ Like function calls, syscalls may modify registers A, B and C and return a value
 ### OS (os.dasm)
 |   | id | literal | description |
 |:-:|:-- |:------- |:----------- |
-| ![done][done] | 0xf000 | OS_VERSION | returns the OS' Version in A. MMMMMMMMmmmmmmmm M=Major m=minor |
+| ![done][done] | 0xf000 | OS_VERSION | returns the OS' Version in A. `MMMMMMMMmmmmmmmm` M=Major m=minor |
 | ![untested][untested] | 0xf001 | OS_SHUTDOWN | shuts the system down (kills all processes and halts) |
 ***
 ### PROC (proc.dasm)
